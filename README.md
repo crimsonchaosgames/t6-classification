@@ -16,6 +16,7 @@ This should create a natural description framework for a board game (or, more br
 Each axis describes an independent dimension of a game. Multiple values may be selected for each axis unless otherwise specified. Best practices suggest no more than two per axis.
 
 EXAMPLES
+
 ==Chess==
 Teamplay: Competitive (Direct)
 Tools: Board
