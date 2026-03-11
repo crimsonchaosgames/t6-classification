@@ -6,10 +6,15 @@ The purpose of this document is to propose a standard classification system for 
 The six classification axes— each beginning with “T” — map to the six fundamental questions (Who, What, How, Why, Where, When):
 
 Teamplay (Who) — Who are you with/against?
+
 Tools (What) — What do you use to play?
+
 Technique (How) — How do you make decisions and act?
+
 Target (Why) — Why are you acting (objective)?
+
 Theme (Where) — Where is the fiction set?
+
 Tone (When) — When playing this game, you’ll feel…
 
 This should create a natural description framework for a board game (or, more broadly, any gaming experience) that is easy to parse for ordinary people, as well as avoiding overlapping categories or dense jargon.
